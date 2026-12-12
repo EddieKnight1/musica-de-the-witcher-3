@@ -1,0 +1,36 @@
+{
+  "id": "musica-de-the-witcher-3",
+  "title": "Musica de The Witcher 3",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Eddie Knight",
+      "email": "me@eddieknight.com",
+      "url": "https://linktr.ee/descansocorto",
+      "discord": "eddieknight",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "the-witcher-3-music",
+      "label": "The Witcher 3 Music",
+      "path": "packs/the-witcher-3-music",
+      "type": "Playlist",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+  "description": ""
+}
